@@ -1,0 +1,19 @@
+RECORDING FROM THE BRAIN
+
+Functional Magnetic Resonance Imaging (fMRI):
+Looks at spatial activity caused by blood oxygenation (blood flowing to areas of the brain where there is neural activity)
+Slower noninvasive process
+
+Electroencephalography (EEG)
+Directly captures electrical activity in the brain 
+Faster noninvasive process
+
+To look at individual neurons:
+Electrode Array 
+Calcium Imaging 
+
+NEURAL CODE
+Encoding - how does a stimulus cause a pattern of responses
+
+
+Decoding - what do these responses tell us about the stimulus
